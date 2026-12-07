@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Finding domains…</string>
     <string name="account_setup_mpn_domain">Mail domain</string>
     <string name="account_setup_mpn_mailbox">Mailbox name</string>
+    <string name="account_setup_mpn_sign_in">Sign in</string>
 </resources>

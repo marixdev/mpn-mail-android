@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Поиск доменов…</string>
     <string name="account_setup_mpn_domain">Почтовый домен</string>
     <string name="account_setup_mpn_mailbox">Имя почтового ящика</string>
+    <string name="account_setup_mpn_sign_in">Войти</string>
 </resources>

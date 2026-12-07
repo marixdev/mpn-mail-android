@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Mencari domain…</string>
     <string name="account_setup_mpn_domain">Domain email</string>
     <string name="account_setup_mpn_mailbox">Nama kotak surat</string>
+    <string name="account_setup_mpn_sign_in">Masuk</string>
 </resources>

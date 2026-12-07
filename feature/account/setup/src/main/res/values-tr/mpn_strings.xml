@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Alan adları bulunuyor…</string>
     <string name="account_setup_mpn_domain">Posta alan adı</string>
     <string name="account_setup_mpn_mailbox">Posta kutusu adı</string>
+    <string name="account_setup_mpn_sign_in">Oturum aç</string>
 </resources>

@@ -2,7 +2,7 @@ name: MPN Mail Android QA
 
 on:
   push:
-    branches: [feat/mini-panel-onboarding]
+    branches: [feat/mini-panel-onboarding, fix/mpn-direct-onboarding]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,8 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: platform-tools platforms;android-37.0
+      - name: Test the account setup
+        run: ./gradlew --no-daemon :feature:account:setup:testDebugUnitTest
       - name: Build the debug APK
         run: ./gradlew --no-daemon :app-thunderbird:assembleFossDebug -Pminify=false
       - name: Upload QA APK

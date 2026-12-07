@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Recherche des domaines…</string>
     <string name="account_setup_mpn_domain">Domaine de messagerie</string>
     <string name="account_setup_mpn_mailbox">Nom de la boîte mail</string>
+    <string name="account_setup_mpn_sign_in">Se connecter</string>
 </resources>

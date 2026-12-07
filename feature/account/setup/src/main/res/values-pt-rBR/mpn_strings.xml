@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Encontrando domínios…</string>
     <string name="account_setup_mpn_domain">Domínio de e-mail</string>
     <string name="account_setup_mpn_mailbox">Nome da caixa de correio</string>
+    <string name="account_setup_mpn_sign_in">Entrar</string>
 </resources>

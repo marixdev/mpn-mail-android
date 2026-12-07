@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Buscando dominios…</string>
     <string name="account_setup_mpn_domain">Dominio de correo</string>
     <string name="account_setup_mpn_mailbox">Nombre del buzón</string>
+    <string name="account_setup_mpn_sign_in">Iniciar sesión</string>
 </resources>

@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Hinahanap ang mga domain…</string>
     <string name="account_setup_mpn_domain">Mail domain</string>
     <string name="account_setup_mpn_mailbox">Pangalan ng mailbox</string>
+    <string name="account_setup_mpn_sign_in">Mag-sign in</string>
 </resources>

@@ -6,5 +6,5 @@ import org.koin.dsl.module
 
 internal val appCommonStartupDiModule: Module = module {
     single<DatabaseUpgradeInterceptor> { DefaultDatabaseUpgradeInterceptor() }
-    single<StartupRouter> { DefaultStartupRouter(get(), get()) }
+    single<StartupRouter> { DefaultStartupRouter(get(), get(), get()) }
 }

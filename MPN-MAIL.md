@@ -5,11 +5,10 @@ project and license are described in README.md and LICENSE.
 
 ## Connect an account
 
-On the add-account screen, choose **Connect to Mini Panel**, enter a mail
-server HTTPS hostname or a VPS IP, and choose one of its Webmail domains.
-Enter the mailbox name, then continue to the standard Thunderbird password
-and account validation screen. An input such as `sales` for `example.com`
-becomes `sales@example.com`.
+Open MPN Mail and enter your mail server’s HTTPS hostname or VPS IP. If
+the server has multiple Webmail domains, select one. Enter the mailbox name
+and password, then tap **Sign in**. An input such as `sales` for
+`example.com` becomes `sales@example.com`.
 
 The app fetches `/.well-known/mpn-mail/v1.json` directly from the chosen
 HTTPS server. It uses the platform trust store and refuses redirects during

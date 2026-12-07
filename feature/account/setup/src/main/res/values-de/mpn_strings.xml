@@ -10,4 +10,5 @@
     <string name="account_setup_mpn_loading">Domains werden gesucht…</string>
     <string name="account_setup_mpn_domain">Mail-Domain</string>
     <string name="account_setup_mpn_mailbox">Postfachname</string>
+    <string name="account_setup_mpn_sign_in">Anmelden</string>
 </resources>

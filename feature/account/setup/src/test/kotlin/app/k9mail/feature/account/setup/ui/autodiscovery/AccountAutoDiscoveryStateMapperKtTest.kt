@@ -3,11 +3,15 @@ package app.k9mail.feature.account.setup.ui.autodiscovery
 import app.k9mail.autodiscovery.api.AutoDiscoveryResult
 import app.k9mail.autodiscovery.api.ImapServerSettings
 import app.k9mail.autodiscovery.api.SmtpServerSettings
+import app.k9mail.feature.account.common.domain.entity.AccountDisplayOptions
 import app.k9mail.feature.account.common.domain.entity.AccountState
+import app.k9mail.feature.account.common.domain.entity.AccountSyncOptions
 import app.k9mail.feature.account.common.domain.entity.AuthenticationType
 import app.k9mail.feature.account.common.domain.entity.IncomingProtocolType
 import app.k9mail.feature.account.setup.domain.entity.AutoDiscoveryAuthenticationType
 import app.k9mail.feature.account.setup.domain.entity.AutoDiscoveryConnectionSecurity
+import app.k9mail.feature.account.setup.domain.entity.EmailCheckFrequency
+import app.k9mail.feature.account.setup.domain.entity.EmailDisplayCount
 import app.k9mail.feature.account.setup.domain.entity.toConnectionSecurity
 import app.k9mail.feature.account.setup.ui.options.display.DisplayOptionsContract
 import assertk.assertThat
@@ -34,6 +38,26 @@ class AccountAutoDiscoveryStateMapperKtTest {
                 authorizationState = null,
                 displayOptions = null,
                 syncOptions = null,
+            ),
+        )
+    }
+
+    @Test
+    fun `Mini Panel sign in supplies the account options required to skip the wizard`() {
+        val accountState = AUTO_DISCOVERY_STATE.toAccountState(useDefaultOptions = true)
+
+        assertThat(accountState.displayOptions).isEqualTo(
+            AccountDisplayOptions(
+                accountName = AUTO_DISCOVERY_STATE.emailAddress.value,
+                displayName = "",
+                emailSignature = null,
+            ),
+        )
+        assertThat(accountState.syncOptions).isEqualTo(
+            AccountSyncOptions(
+                checkFrequencyInMinutes = EmailCheckFrequency.DEFAULT.minutes,
+                messageDisplayCount = EmailDisplayCount.DEFAULT.count,
+                showNotification = true,
             ),
         )
     }

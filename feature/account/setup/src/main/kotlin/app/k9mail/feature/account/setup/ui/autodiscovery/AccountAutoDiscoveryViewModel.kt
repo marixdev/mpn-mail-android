@@ -40,10 +40,12 @@ internal class AccountAutoDiscoveryViewModel(
 
     override fun event(event: Event) {
         when (event) {
-            is Event.MiniPanelAccountSelected -> {
+            is Event.MiniPanelSignIn -> {
                 val imap = event.settings.incomingServerSettings as ImapServerSettings
                 changeEmailAddress(imap.username)
                 updateAutoDiscoverySettings(event.settings)
+                changePassword(event.password)
+                submitPassword(useDefaultOptions = true)
             }
 
             is Event.EmailAddressChanged -> changeEmailAddress(event.emailAddress)
@@ -210,7 +212,7 @@ internal class AccountAutoDiscoveryViewModel(
         }
     }
 
-    private fun submitPassword() {
+    private fun submitPassword(useDefaultOptions: Boolean = false) {
         with(state.value) {
             val emailValidationResult = validator.validateEmailAddress(emailAddress.value)
             val passwordValidationResult = validator.validatePassword(password.value)
@@ -235,7 +237,7 @@ internal class AccountAutoDiscoveryViewModel(
             }
 
             if (!hasError) {
-                navigateNext(state.value.autoDiscoverySettings != null)
+                navigateNext(state.value.autoDiscoverySettings != null, useDefaultOptions)
             }
         }
     }
@@ -281,15 +283,15 @@ internal class AccountAutoDiscoveryViewModel(
 
     private fun navigateBack() = emitEffect(Effect.NavigateBack)
 
-    private fun navigateNext(isAutomaticConfig: Boolean) {
-        accountStateRepository.setState(state.value.toAccountState())
+    private fun navigateNext(isAutomaticConfig: Boolean, useDefaultOptions: Boolean = false) {
+        accountStateRepository.setState(state.value.toAccountState(useDefaultOptions))
 
         emitEffect(
             Effect.NavigateNext(
                 result = mapToAutoDiscoveryResult(
                     isAutomaticConfig = isAutomaticConfig,
                     incomingServerSettings = state.value.autoDiscoverySettings?.incomingServerSettings,
-                ),
+                ).copy(useDefaultOptions = useDefaultOptions),
             ),
         )
     }
