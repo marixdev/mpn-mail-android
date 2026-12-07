@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Kumonekta sa Mini Panel</string>
+    <string name="account_setup_mpn_discover">Hanapin ang mga domain</string>
+    <string name="account_setup_mpn_invalid_address">Maglagay ng valid na hostname o IP address ng server</string>
+    <string name="account_setup_mpn_no_domains">Walang naka-enable na Webmail domain sa server na ito</string>
+    <string name="account_setup_mpn_tls_error">Maglagay ng hostname na may pinagkakatiwalaang HTTPS certificate</string>
+    <string name="account_setup_mpn_connection_error">Hindi makakonekta sa server</string>
+    <string name="account_setup_mpn_server">Address ng mail server</string>
+    <string name="account_setup_mpn_loading">Hinahanap ang mga domain…</string>
+    <string name="account_setup_mpn_domain">Mail domain</string>
+    <string name="account_setup_mpn_mailbox">Pangalan ng mailbox</string>
+</resources>

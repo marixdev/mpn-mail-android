@@ -1,5 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name" translatable="false">Thunderbird</string>
-    <string name="brand_name" translatable="false">Thunderbird</string>
+    <string name="app_name" translatable="false">MPN Mail</string>
+    <string name="brand_name" translatable="false">MPN Mail</string>
+    <string-array name="supported_languages" translatable="false">
+        <item />
+        <item>en</item>
+        <item>vi</item>
+        <item>zh_CN</item>
+        <item>ja</item>
+        <item>ko</item>
+        <item>de</item>
+        <item>fr</item>
+        <item>es</item>
+        <item>pt_BR</item>
+        <item>in</item>
+        <item>ru</item>
+        <item>tr</item>
+        <item>th</item>
+        <item>fil</item>
+    </string-array>
 </resources>

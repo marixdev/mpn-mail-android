@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">เชื่อมต่อกับ Mini Panel</string>
+    <string name="account_setup_mpn_discover">ค้นหาโดเมน</string>
+    <string name="account_setup_mpn_invalid_address">ป้อนชื่อโฮสต์หรือที่อยู่ IP ของเซิร์ฟเวอร์ที่ถูกต้อง</string>
+    <string name="account_setup_mpn_no_domains">ไม่มีโดเมน Webmail ที่เปิดใช้งานบนเซิร์ฟเวอร์นี้</string>
+    <string name="account_setup_mpn_tls_error">ป้อนชื่อโฮสต์ที่มีใบรับรอง HTTPS ที่เชื่อถือได้</string>
+    <string name="account_setup_mpn_connection_error">ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ได้</string>
+    <string name="account_setup_mpn_server">ที่อยู่เซิร์ฟเวอร์อีเมล</string>
+    <string name="account_setup_mpn_loading">กำลังค้นหาโดเมน…</string>
+    <string name="account_setup_mpn_domain">โดเมนอีเมล</string>
+    <string name="account_setup_mpn_mailbox">ชื่อกล่องจดหมาย</string>
+</resources>

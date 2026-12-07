@@ -14,11 +14,11 @@ android {
     namespace = "net.thunderbird.android"
 
     defaultConfig {
-        applicationId = "net.thunderbird.android"
+        applicationId = "biz.mpanel.mail"
         testApplicationId = "net.thunderbird.android.tests"
 
-        versionCode = 4
-        versionName = "28.0"
+        versionCode = 1
+        versionName = "1.0.0"
 
         buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Thunderbird for Android\"")
     }
@@ -26,59 +26,20 @@ android {
     androidResources {
         // Keep in sync with the resource string array "supported_languages"
         localeFilters += listOf(
-            "ar",
-            "be",
-            "bg",
-            "br",
-            "ca",
-            "co",
-            "cs",
-            "cy",
-            "da",
-            "de",
-            "el",
             "en",
-            "en-rGB",
-            "eo",
-            "es",
-            "et",
-            "eu",
-            "fa",
-            "fi",
-            "fr",
-            "fy",
-            "ga",
-            "gd",
-            "gl",
-            "hr",
-            "hu",
-            "in",
-            "is",
-            "it",
-            "iw",
-            "ja",
-            "ko",
-            "lt",
-            "lv",
-            "nb",
-            "nl",
-            "nn",
-            "pl",
-            "pt-rBR",
-            "pt-rPT",
-            "ro",
-            "ru",
-            "sk",
-            "sl",
-            "sq",
-            "sr",
-            "sv",
-            "ta-rIN",
-            "tr",
-            "uk",
             "vi",
             "zh-rCN",
-            "zh-rTW",
+            "ja",
+            "ko",
+            "de",
+            "fr",
+            "es",
+            "pt-rBR",
+            "in",
+            "ru",
+            "tr",
+            "th",
+            "b+fil",
         )
     }
 

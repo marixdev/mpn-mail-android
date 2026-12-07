@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Подключение к Mini Panel</string>
+    <string name="account_setup_mpn_discover">Найти домены</string>
+    <string name="account_setup_mpn_invalid_address">Введите допустимое имя хоста или IP-адрес сервера</string>
+    <string name="account_setup_mpn_no_domains">На этом сервере не включены домены Webmail</string>
+    <string name="account_setup_mpn_tls_error">Введите имя хоста с доверенным сертификатом HTTPS</string>
+    <string name="account_setup_mpn_connection_error">Не удалось подключиться к серверу</string>
+    <string name="account_setup_mpn_server">Адрес почтового сервера</string>
+    <string name="account_setup_mpn_loading">Поиск доменов…</string>
+    <string name="account_setup_mpn_domain">Почтовый домен</string>
+    <string name="account_setup_mpn_mailbox">Имя почтового ящика</string>
+</resources>

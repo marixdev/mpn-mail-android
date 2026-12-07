@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Mit Mini Panel verbinden</string>
+    <string name="account_setup_mpn_discover">Domains suchen</string>
+    <string name="account_setup_mpn_invalid_address">Geben Sie einen gültigen Server-Hostnamen oder eine gültige IP-Adresse ein</string>
+    <string name="account_setup_mpn_no_domains">Auf diesem Server sind keine Webmail-Domains aktiviert</string>
+    <string name="account_setup_mpn_tls_error">Geben Sie einen Hostnamen mit vertrauenswürdigem HTTPS-Zertifikat ein</string>
+    <string name="account_setup_mpn_connection_error">Verbindung zum Server nicht möglich</string>
+    <string name="account_setup_mpn_server">Mailserver-Adresse</string>
+    <string name="account_setup_mpn_loading">Domains werden gesucht…</string>
+    <string name="account_setup_mpn_domain">Mail-Domain</string>
+    <string name="account_setup_mpn_mailbox">Postfachname</string>
+</resources>

@@ -42,6 +42,7 @@ interface AccountAutoDiscoveryContract {
     ) : LoadingErrorState<Error>
 
     sealed interface Event {
+        data class MiniPanelAccountSelected(val settings: AutoDiscoveryResult.Settings) : Event
         data class EmailAddressChanged(val emailAddress: String) : Event
         data class PasswordChanged(val password: String) : Event
         data class ResultApprovalChanged(val confirmed: Boolean) : Event
