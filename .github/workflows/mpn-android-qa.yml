@@ -1,0 +1,29 @@
+name: MPN Mail Android QA
+
+on:
+  push:
+    branches: [feat/mini-panel-onboarding]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup-gradle
+      - name: Install Android compile SDK
+        run: sdkmanager "platforms;android-37"
+      - name: Build the debug APK
+        run: ./gradlew --no-daemon :app-thunderbird:assembleFossDebug -Pminify=false
+      - name: Upload QA APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: mpn-mail-android-debug
+          path: app-thunderbird/build/outputs/apk/foss/debug/*.apk
+          if-no-files-found: error
