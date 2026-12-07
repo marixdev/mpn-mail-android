@@ -18,8 +18,8 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/setup-gradle
       - uses: android-actions/setup-android@v3
-      - name: Install Android compile SDK
-        run: sdkmanager "platforms;android-37"
+        with:
+          packages: platform-tools platforms;android-37
       - name: Build the debug APK
         run: ./gradlew --no-daemon :app-thunderbird:assembleFossDebug -Pminify=false
       - name: Upload QA APK
