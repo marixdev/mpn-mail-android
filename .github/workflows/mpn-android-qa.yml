@@ -28,3 +28,11 @@ jobs:
           name: mpn-mail-android-debug
           path: app-thunderbird/build/outputs/apk/foss/debug/*.apk
           if-no-files-found: error
+      - name: Build unsigned production APK for offline signing
+        run: ./gradlew --no-daemon :app-thunderbird:assembleFossRelease -Pminify=false
+      - name: Upload unsigned production APK
+        uses: actions/upload-artifact@v7
+        with:
+          name: mpn-mail-android-unsigned
+          path: app-thunderbird/build/outputs/apk/foss/release/*-unsigned.apk
+          if-no-files-found: error
