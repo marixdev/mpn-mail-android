@@ -12,7 +12,7 @@
     <string name="account_setup_mpn_mailbox">Nom de la boîte mail</string>
     <string name="account_setup_mpn_sign_in">Se connecter</string>
     <string name="account_setup_mpn_sign_in_title">Connectez-vous à votre boîte aux lettres</string>
-    <string name="account_setup_mpn_subtitle_server">Saisissez l'adresse du serveur Mini Panel qui héberge vos e-mails.</string>
+    <string name="account_setup_mpn_subtitle_server">Saisissez l\'adresse du serveur Mini Panel qui héberge vos e-mails.</string>
     <string name="account_setup_mpn_subtitle_account">Utilisez le nom de boîte et le mot de passe fournis par votre administrateur.</string>
     <string name="account_setup_mpn_step">Étape %1$d sur %2$d</string>
     <string name="account_setup_mpn_server_hint">Par exemple : mail.example.com</string>
