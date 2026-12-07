@@ -30,5 +30,5 @@ Use JDK 21 and the Android compile SDK selected by the Gradle project.
 
 Debug builds use a separate application ID and are intended for QA.
 The production package ID is `biz.mpanel.mail`. When publishing a signed
-release, attach its production APK as `mpn-mail-android.apk`. The Mini Panel
-download points directly to that asset in the latest GitHub Release.
+release, the release workflow attaches its production APK as
+`mpn-mail-android-<versionName>.apk`, for example `mpn-mail-android-1.0.1.apk`.

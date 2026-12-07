@@ -170,22 +170,20 @@ internal fun MiniPanelConnectForm(
                             password = ""
                         },
                     )
-                    if (result.domains.size > 1) {
-                        TextTitleSmall(text = stringResource(R.string.account_setup_mpn_domain))
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .heightIn(max = 200.dp)
-                                .verticalScroll(rememberScrollState()),
-                        ) {
-                            for (name in result.domains) {
-                                RadioButton(
-                                    selected = domain == name,
-                                    label = name,
-                                    onClick = { domain = name },
-                                    modifier = Modifier.fillMaxWidth(),
-                                )
-                            }
+                    TextTitleSmall(text = stringResource(R.string.account_setup_mpn_domain))
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 200.dp)
+                            .verticalScroll(rememberScrollState()),
+                    ) {
+                        for (name in result.domains) {
+                            RadioButton(
+                                selected = domain == name,
+                                label = name,
+                                onClick = { domain = name },
+                                modifier = Modifier.fillMaxWidth(),
+                            )
                         }
                     }
                     TextInput(

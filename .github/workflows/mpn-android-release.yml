@@ -65,15 +65,16 @@ jobs:
           shopt -s nullglob
           apks=(app-thunderbird/build/outputs/apk/foss/release/*.apk)
           test "${#apks[@]}" -eq 1
-          cp "${apks[0]}" release/mpn-mail-android.apk
+          apk="mpn-mail-android-$RELEASE_VERSION.apk"
+          cp "${apks[0]}" "release/$apk"
           tools="$ANDROID_HOME/build-tools/36.0.0"
-          fingerprint=$("$tools/apksigner" verify --print-certs release/mpn-mail-android.apk |
+          fingerprint=$("$tools/apksigner" verify --print-certs "release/$apk" |
             awk -F ': ' '/Signer #1 certificate SHA-256 digest/ {print $2}')
           test "$fingerprint" = 0c7d9b1a31c3535d90cb1cb7b336064e332be27da08f0ac5c8cf80e47d2643d1
-          badging=$("$tools/aapt" dump badging release/mpn-mail-android.apk)
+          badging=$("$tools/aapt" dump badging "release/$apk")
           package_line=$(grep "^package: name='biz.mpanel.mail' " <<< "$badging")
           [[ "$package_line" == *"versionName='$RELEASE_VERSION'"* ]]
-          (cd release && sha256sum mpn-mail-android.apk > SHA256SUMS)
+          (cd release && sha256sum "$apk" > SHA256SUMS)
           echo "version=$RELEASE_VERSION" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v7
         with:
