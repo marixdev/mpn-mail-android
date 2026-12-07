@@ -10,4 +10,16 @@
     <string name="account_setup_mpn_loading">도메인을 찾는 중…</string>
     <string name="account_setup_mpn_domain">메일 도메인</string>
     <string name="account_setup_mpn_mailbox">사서함 이름</string>
+    <string name="account_setup_mpn_sign_in">로그인</string>
+    <string name="account_setup_mpn_sign_in_title">메일함에 로그인</string>
+    <string name="account_setup_mpn_subtitle_server">이메일을 호스팅하는 Mini Panel 서버 주소를 입력하세요.</string>
+    <string name="account_setup_mpn_subtitle_account">관리자가 제공한 메일함 이름과 비밀번호를 사용하세요.</string>
+    <string name="account_setup_mpn_step">%2$d단계 중 %1$d단계</string>
+    <string name="account_setup_mpn_server_hint">예: mail.example.com</string>
+    <string name="account_setup_mpn_connected_to">연결된 서버</string>
+    <string name="account_setup_mpn_change_server">변경</string>
+    <string name="account_setup_mpn_address_preview">이메일 주소: %s</string>
+    <string name="account_setup_mpn_secure_note">연결이 HTTPS로 암호화됩니다</string>
+    <string name="account_setup_mpn_language">언어</string>
+    <string name="account_setup_mpn_copyright">© %1$d Mini Panel. 모든 권리 보유.</string>
 </resources>

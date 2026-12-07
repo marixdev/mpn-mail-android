@@ -8,13 +8,19 @@ import app.k9mail.feature.account.setup.domain.entity.toConnectionSecurity
 import app.k9mail.feature.account.setup.domain.entity.toIncomingProtocolType
 import app.k9mail.feature.account.setup.domain.toServerSettings
 import app.k9mail.feature.account.setup.ui.options.display.DisplayOptionsContract
+import app.k9mail.feature.account.setup.ui.options.display.toAccountDisplayOptions
+import app.k9mail.feature.account.setup.ui.options.display.toDisplayOptionsState
+import app.k9mail.feature.account.setup.ui.options.sync.toAccountSyncOptions
+import app.k9mail.feature.account.setup.ui.options.sync.toSyncOptionsState
 import net.thunderbird.core.validation.input.NumberInputField
 import net.thunderbird.core.validation.input.StringInputField
 import net.thunderbird.feature.account.server.settings.ui.incoming.IncomingServerSettingsContract
 import net.thunderbird.feature.account.server.settings.ui.outgoing.OutgoingServerSettingsContract
 
-internal fun AccountAutoDiscoveryContract.State.toAccountState(): AccountState {
-    return AccountState(
+internal fun AccountAutoDiscoveryContract.State.toAccountState(
+    useDefaultOptions: Boolean = false,
+): AccountState {
+    val accountState = AccountState(
         emailAddress = emailAddress.value,
         incomingServerSettings = autoDiscoverySettings?.incomingServerSettings?.toServerSettings(password.value),
         outgoingServerSettings = autoDiscoverySettings?.outgoingServerSettings?.toServerSettings(password.value),
@@ -22,6 +28,14 @@ internal fun AccountAutoDiscoveryContract.State.toAccountState(): AccountState {
         displayOptions = null,
         syncOptions = null,
     )
+    return if (useDefaultOptions) {
+        accountState.copy(
+            displayOptions = accountState.toDisplayOptionsState().toAccountDisplayOptions(),
+            syncOptions = accountState.toSyncOptionsState().toAccountSyncOptions(),
+        )
+    } else {
+        accountState
+    }
 }
 
 internal fun AccountAutoDiscoveryContract.State.toIncomingConfigState(): IncomingServerSettingsContract.State {

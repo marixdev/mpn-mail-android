@@ -24,7 +24,6 @@ import net.thunderbird.components.ui.bolt.atom.Surface
 import net.thunderbird.components.ui.bolt.atom.button.ButtonFilled
 import net.thunderbird.components.ui.bolt.atom.button.ButtonText
 import net.thunderbird.components.ui.bolt.atom.text.TextBodyLarge
-import net.thunderbird.components.ui.bolt.atom.text.TextBodySmall
 import net.thunderbird.components.ui.bolt.atom.text.TextDisplayMediumAutoResize
 import net.thunderbird.components.ui.bolt.common.window.WindowWidthSizeClass
 import net.thunderbird.components.ui.bolt.common.window.calculateWindowSizeInfo
@@ -230,12 +229,6 @@ private fun WelcomeFooter(
             onClick = onImportClick,
         )
 
-        TextBodySmall(
-            text = stringResource(R.string.onboarding_welcome_developed_by),
-            modifier = Modifier
-                .padding(top = BoltTheme.spacings.quadruple)
-                .padding(horizontal = BoltTheme.spacings.double),
-        )
     }
 }
 

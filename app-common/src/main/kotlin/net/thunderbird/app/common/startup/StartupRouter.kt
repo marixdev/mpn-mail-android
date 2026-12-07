@@ -6,6 +6,7 @@ import app.k9mail.feature.launcher.FeatureLauncherTarget
 import com.fsck.k9.activity.MessageHomeActivity
 import net.thunderbird.core.android.account.LegacyAccount
 import net.thunderbird.core.android.account.LegacyAccountManager
+import net.thunderbird.core.common.provider.BrandNameProvider
 import net.thunderbird.feature.account.settings.api.BackgroundAccountRemover
 
 interface StartupRouter {
@@ -15,6 +16,7 @@ interface StartupRouter {
 class DefaultStartupRouter(
     private val accountManager: LegacyAccountManager,
     private val accountRemover: BackgroundAccountRemover,
+    private val brandNameProvider: BrandNameProvider,
 ) : StartupRouter {
     override fun routeToNextScreen(activity: Activity) {
         val accounts = accountManager.findAll()
@@ -22,7 +24,12 @@ class DefaultStartupRouter(
 
         val hasAccountSetup = accounts.any { it.isFinishedSetup }
         if (!hasAccountSetup) {
-            FeatureLauncherActivity.launch(activity, FeatureLauncherTarget.Onboarding)
+            val target = if (brandNameProvider.brandName == "MPN Mail") {
+                FeatureLauncherTarget.AccountSetup
+            } else {
+                FeatureLauncherTarget.Onboarding
+            }
+            FeatureLauncherActivity.launch(activity, target)
         } else {
             MessageHomeActivity.launch(activity)
         }

@@ -19,4 +19,6 @@
         <item>th</item>
         <item>fil</item>
     </string-array>
+    <string name="user_forum_url" translatable="false">https://forum.mpanel.biz/</string>
+    <string name="app_webpage_url" translatable="false">https://mpanel.biz/</string>
 </resources>

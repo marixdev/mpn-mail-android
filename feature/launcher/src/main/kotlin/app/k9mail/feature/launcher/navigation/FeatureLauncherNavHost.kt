@@ -15,6 +15,7 @@ import app.k9mail.feature.launcher.FeatureLauncherExternalContract.AccountSetupC
 import app.k9mail.feature.launcher.FeatureLauncherExternalContract.MessageListLauncher
 import app.k9mail.feature.onboarding.main.navigation.OnboardingNavigation
 import app.k9mail.feature.onboarding.main.navigation.OnboardingRoute
+import net.thunderbird.core.common.provider.BrandNameProvider
 import net.thunderbird.core.featureflag.navigation.RemoteFeatureFlagNavigation
 import net.thunderbird.feature.account.settings.api.AccountSettingsNavigation
 import net.thunderbird.feature.account.settings.api.AccountSettingsRoute
@@ -44,12 +45,14 @@ fun FeatureLauncherNavHost(
     thundermailNavigation: ThundermailNavigation = koinInject(),
     changelogNavigation: ChangelogNavigation = koinInject(),
     remoteFeatureFlagNavigation: RemoteFeatureFlagNavigation = koinInject(),
+    brandNameProvider: BrandNameProvider = koinInject(),
 ) {
     val activity = LocalActivity.current as ComponentActivity
+    val isMiniPanel = brandNameProvider.brandName == "MPN Mail"
 
     NavHost(
         navController = navController,
-        startDestination = OnboardingRoute.Onboarding(),
+        startDestination = if (isMiniPanel) AccountSetupRoute.AccountSetup() else OnboardingRoute.Onboarding(),
         modifier = modifier,
     ) {
         changelogNavigation.registerRoutes(
@@ -93,6 +96,7 @@ fun FeatureLauncherNavHost(
                 when (it) {
                     is AccountSetupRoute.AccountSetup -> {
                         messageListLauncher.launch(it.accountId)
+                        if (isMiniPanel) activity.finish()
                     }
 
                     is AccountSetupRoute.ThundermailScanQrCode ->

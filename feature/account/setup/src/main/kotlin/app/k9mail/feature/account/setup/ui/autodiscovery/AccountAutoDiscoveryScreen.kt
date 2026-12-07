@@ -28,16 +28,17 @@ internal fun AccountAutoDiscoveryScreen(
         }
     }
 
-    BackHandler {
-        dispatch(Event.OnBackClicked)
+    val handleBack = {
+        if (brandNameProvider.brandName == "MPN Mail") onBack() else dispatch(Event.OnBackClicked)
     }
+    BackHandler(onBack = handleBack)
 
     Scaffold(
         modifier = modifier,
     ) { innerPadding ->
         AccountAutoDiscoveryContent(
             state = state.value,
-            onEvent = { dispatch(it) },
+            onEvent = { if (it == Event.OnBackClicked) handleBack() else dispatch(it) },
             onThundermailClick = onThundermailClick,
             onScanQrCodeClick = onScanQrCodeClick,
             oAuthViewModel = viewModel.oAuthViewModel,

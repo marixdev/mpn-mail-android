@@ -10,4 +10,16 @@
     <string name="account_setup_mpn_loading">Encontrando domínios…</string>
     <string name="account_setup_mpn_domain">Domínio de e-mail</string>
     <string name="account_setup_mpn_mailbox">Nome da caixa de correio</string>
+    <string name="account_setup_mpn_sign_in">Entrar</string>
+    <string name="account_setup_mpn_sign_in_title">Entre na sua caixa de correio</string>
+    <string name="account_setup_mpn_subtitle_server">Digite o endereço do servidor Mini Panel que hospeda seu e-mail.</string>
+    <string name="account_setup_mpn_subtitle_account">Use o nome da caixa de correio e a senha fornecidos pelo administrador.</string>
+    <string name="account_setup_mpn_step">Etapa %1$d de %2$d</string>
+    <string name="account_setup_mpn_server_hint">Por exemplo: mail.example.com</string>
+    <string name="account_setup_mpn_connected_to">Servidor conectado</string>
+    <string name="account_setup_mpn_change_server">Alterar</string>
+    <string name="account_setup_mpn_address_preview">Endereço de e-mail: %s</string>
+    <string name="account_setup_mpn_secure_note">Sua conexão é criptografada com HTTPS</string>
+    <string name="account_setup_mpn_language">Idioma</string>
+    <string name="account_setup_mpn_copyright">© %1$d Mini Panel. Todos os direitos reservados.</string>
 </resources>

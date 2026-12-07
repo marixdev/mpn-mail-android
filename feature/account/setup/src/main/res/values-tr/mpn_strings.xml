@@ -10,4 +10,16 @@
     <string name="account_setup_mpn_loading">Alan adları bulunuyor…</string>
     <string name="account_setup_mpn_domain">Posta alan adı</string>
     <string name="account_setup_mpn_mailbox">Posta kutusu adı</string>
+    <string name="account_setup_mpn_sign_in">Oturum aç</string>
+    <string name="account_setup_mpn_sign_in_title">Posta kutunuza giriş yapın</string>
+    <string name="account_setup_mpn_subtitle_server">E-postanızı barındıran Mini Panel sunucusunun adresini girin.</string>
+    <string name="account_setup_mpn_subtitle_account">Yöneticinizin verdiği posta kutusu adını ve parolayı kullanın.</string>
+    <string name="account_setup_mpn_step">Adım %1$d / %2$d</string>
+    <string name="account_setup_mpn_server_hint">Örneğin: mail.example.com</string>
+    <string name="account_setup_mpn_connected_to">Bağlı sunucu</string>
+    <string name="account_setup_mpn_change_server">Değiştir</string>
+    <string name="account_setup_mpn_address_preview">E-posta adresi: %s</string>
+    <string name="account_setup_mpn_secure_note">Bağlantınız HTTPS ile şifrelenir</string>
+    <string name="account_setup_mpn_language">Dil</string>
+    <string name="account_setup_mpn_copyright">© %1$d Mini Panel. Tüm hakları saklıdır.</string>
 </resources>

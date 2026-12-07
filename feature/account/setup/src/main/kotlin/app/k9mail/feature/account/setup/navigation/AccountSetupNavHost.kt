@@ -49,6 +49,7 @@ fun AccountSetupNavHost(
     val navController = rememberNavController()
     var isAutomaticConfig by rememberSaveable { mutableStateOf(skipToIncomingValidation) }
     var hasSpecialFolders by rememberSaveable { mutableStateOf(false) }
+    var useDefaultOptions by rememberSaveable { mutableStateOf(false) }
 
     NavHost(
         navController = navController,
@@ -62,6 +63,7 @@ fun AccountSetupNavHost(
             AccountAutoDiscoveryScreen(
                 onNext = { result ->
                     isAutomaticConfig = result.isAutomaticConfig
+                    useDefaultOptions = result.useDefaultOptions
                     if (isAutomaticConfig) {
                         hasSpecialFolders = checkSpecialFoldersSupport(result.incomingProtocolType)
                         navController.navigate(NESTED_NAVIGATION_INCOMING_SERVER_VALIDATION)
@@ -119,10 +121,10 @@ fun AccountSetupNavHost(
             ServerValidationScreen(
                 onNext = {
                     navController.navigate(
-                        if (hasSpecialFolders) {
-                            NESTED_NAVIGATION_SPECIAL_FOLDERS
-                        } else {
-                            NESTED_NAVIGATION_DISPLAY_OPTIONS
+                        when {
+                            useDefaultOptions -> NESTED_NAVIGATION_CREATE_ACCOUNT
+                            hasSpecialFolders -> NESTED_NAVIGATION_SPECIAL_FOLDERS
+                            else -> NESTED_NAVIGATION_DISPLAY_OPTIONS
                         },
                     ) {
                         if (isAutomaticConfig) {

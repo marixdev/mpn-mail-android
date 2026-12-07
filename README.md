@@ -6,9 +6,9 @@ MPN Mail is the Android email client for [Mini Panel](https://mpanel.biz/). It i
 
 ## Connect to Mini Panel
 
-1. In MPN Mail, open **Add account** and choose **Connect to Mini Panel**.
-2. Enter the HTTPS hostname of your Mini Panel mail server, or enter the VPS IP if the certificate covers that IP.
-3. Select a Webmail domain, enter your mailbox name, then enter its password when prompted.
+1. Open MPN Mail and enter your Mini Panel mail server’s HTTPS hostname. You can enter the VPS IP if the certificate covers that IP.
+2. Select a Webmail domain if the server has more than one.
+3. Enter your mailbox name and password, then tap **Sign in**.
 
 The app uses IMAP over TLS on port 993 and SMTP submission with STARTTLS on port 587. The Mini Panel connection screen is available in 14 languages. See the [connection details](MPN-MAIL.md) for discovery and certificate requirements.
 

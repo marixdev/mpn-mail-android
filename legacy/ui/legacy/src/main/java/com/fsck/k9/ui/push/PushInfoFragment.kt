@@ -61,9 +61,9 @@ class PushInfoFragment : Fragment() {
             )
         }
 
-        view.findViewById<MaterialButton>(R.id.learnMoreButton).setOnClickListener {
-            launchLearnMoreAction()
-        }
+        val learnMoreButton = view.findViewById<MaterialButton>(R.id.learnMoreButton)
+        learnMoreButton.isVisible = !appNameProvider.appName.startsWith("MPN Mail")
+        learnMoreButton.setOnClickListener { launchLearnMoreAction() }
     }
 
     private fun initializeDisablePushSection(view: View) {

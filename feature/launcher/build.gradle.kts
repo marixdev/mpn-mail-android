@@ -8,6 +8,7 @@ android {
 }
 
 dependencies {
+    implementation(projects.core.common)
     api(projects.feature.changelog.api)
     implementation(projects.core.featureflag)
     implementation(projects.legacy.ui.base)

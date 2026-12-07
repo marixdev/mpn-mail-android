@@ -10,4 +10,16 @@
     <string name="account_setup_mpn_loading">Domains werden gesucht…</string>
     <string name="account_setup_mpn_domain">Mail-Domain</string>
     <string name="account_setup_mpn_mailbox">Postfachname</string>
+    <string name="account_setup_mpn_sign_in">Anmelden</string>
+    <string name="account_setup_mpn_sign_in_title">In Ihrem Postfach anmelden</string>
+    <string name="account_setup_mpn_subtitle_server">Geben Sie die Adresse des Mini-Panel-Servers ein, der Ihre E-Mails hostet.</string>
+    <string name="account_setup_mpn_subtitle_account">Verwenden Sie den Postfachnamen und das Passwort Ihres Administrators.</string>
+    <string name="account_setup_mpn_step">Schritt %1$d von %2$d</string>
+    <string name="account_setup_mpn_server_hint">Zum Beispiel: mail.example.com</string>
+    <string name="account_setup_mpn_connected_to">Verbundener Server</string>
+    <string name="account_setup_mpn_change_server">Ändern</string>
+    <string name="account_setup_mpn_address_preview">E-Mail-Adresse: %s</string>
+    <string name="account_setup_mpn_secure_note">Ihre Verbindung ist mit HTTPS verschlüsselt</string>
+    <string name="account_setup_mpn_language">Sprache</string>
+    <string name="account_setup_mpn_copyright">© %1$d Mini Panel. Alle Rechte vorbehalten.</string>
 </resources>
