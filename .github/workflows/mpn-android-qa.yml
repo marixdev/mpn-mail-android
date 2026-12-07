@@ -17,6 +17,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: ./.github/actions/setup-gradle
+      - uses: android-actions/setup-android@v3
       - name: Install Android compile SDK
         run: sdkmanager "platforms;android-37"
       - name: Build the debug APK
