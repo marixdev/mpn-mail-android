@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">连接到 Mini Panel</string>
+    <string name="account_setup_mpn_discover">查找域名</string>
+    <string name="account_setup_mpn_invalid_address">请输入有效的服务器主机名或 IP 地址</string>
+    <string name="account_setup_mpn_no_domains">此服务器未启用任何 Webmail 域名</string>
+    <string name="account_setup_mpn_tls_error">请输入具有受信任 HTTPS 证书的主机名</string>
+    <string name="account_setup_mpn_connection_error">无法连接到服务器</string>
+    <string name="account_setup_mpn_server">邮件服务器地址</string>
+    <string name="account_setup_mpn_loading">正在查找域名…</string>
+    <string name="account_setup_mpn_domain">邮件域名</string>
+    <string name="account_setup_mpn_mailbox">邮箱名称</string>
+</resources>

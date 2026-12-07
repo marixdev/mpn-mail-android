@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Hubungkan ke Mini Panel</string>
+    <string name="account_setup_mpn_discover">Temukan domain</string>
+    <string name="account_setup_mpn_invalid_address">Masukkan nama host atau alamat IP server yang valid</string>
+    <string name="account_setup_mpn_no_domains">Tidak ada domain Webmail yang diaktifkan di server ini</string>
+    <string name="account_setup_mpn_tls_error">Masukkan nama host dengan sertifikat HTTPS tepercaya</string>
+    <string name="account_setup_mpn_connection_error">Tidak dapat terhubung ke server</string>
+    <string name="account_setup_mpn_server">Alamat server email</string>
+    <string name="account_setup_mpn_loading">Mencari domain…</string>
+    <string name="account_setup_mpn_domain">Domain email</string>
+    <string name="account_setup_mpn_mailbox">Nama kotak surat</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Mini Panel に接続</string>
+    <string name="account_setup_mpn_discover">ドメインを検索</string>
+    <string name="account_setup_mpn_invalid_address">有効なサーバーのホスト名または IP アドレスを入力してください</string>
+    <string name="account_setup_mpn_no_domains">このサーバーでは Webmail ドメインが有効になっていません</string>
+    <string name="account_setup_mpn_tls_error">信頼できる HTTPS 証明書を持つホスト名を入力してください</string>
+    <string name="account_setup_mpn_connection_error">サーバーに接続できませんでした</string>
+    <string name="account_setup_mpn_server">メールサーバーのアドレス</string>
+    <string name="account_setup_mpn_loading">ドメインを検索中…</string>
+    <string name="account_setup_mpn_domain">メールドメイン</string>
+    <string name="account_setup_mpn_mailbox">メールボックス名</string>
+</resources>

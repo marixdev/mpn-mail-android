@@ -40,6 +40,12 @@ internal class AccountAutoDiscoveryViewModel(
 
     override fun event(event: Event) {
         when (event) {
+            is Event.MiniPanelAccountSelected -> {
+                val imap = event.settings.incomingServerSettings as ImapServerSettings
+                changeEmailAddress(imap.username)
+                updateAutoDiscoverySettings(event.settings)
+            }
+
             is Event.EmailAddressChanged -> changeEmailAddress(event.emailAddress)
 
             is Event.PasswordChanged -> changePassword(event.password)

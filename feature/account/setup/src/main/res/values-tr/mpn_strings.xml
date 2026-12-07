@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Mini Panel\'e bağlan</string>
+    <string name="account_setup_mpn_discover">Alan adlarını bul</string>
+    <string name="account_setup_mpn_invalid_address">Geçerli bir sunucu ana bilgisayar adı veya IP adresi girin</string>
+    <string name="account_setup_mpn_no_domains">Bu sunucuda etkin Webmail alan adı yok</string>
+    <string name="account_setup_mpn_tls_error">Güvenilir HTTPS sertifikasına sahip bir ana bilgisayar adı girin</string>
+    <string name="account_setup_mpn_connection_error">Sunucuya bağlanılamadı</string>
+    <string name="account_setup_mpn_server">Posta sunucusu adresi</string>
+    <string name="account_setup_mpn_loading">Alan adları bulunuyor…</string>
+    <string name="account_setup_mpn_domain">Posta alan adı</string>
+    <string name="account_setup_mpn_mailbox">Posta kutusu adı</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_setup_mpn_title">Kết nối với Mini Panel</string>
+    <string name="account_setup_mpn_discover">Tìm tên miền</string>
+    <string name="account_setup_mpn_invalid_address">Nhập tên máy chủ hoặc địa chỉ IP hợp lệ</string>
+    <string name="account_setup_mpn_no_domains">Máy chủ này chưa bật tên miền Webmail nào</string>
+    <string name="account_setup_mpn_tls_error">Nhập tên máy chủ có chứng chỉ HTTPS đáng tin cậy</string>
+    <string name="account_setup_mpn_connection_error">Không thể kết nối với máy chủ</string>
+    <string name="account_setup_mpn_server">Địa chỉ máy chủ thư</string>
+    <string name="account_setup_mpn_loading">Đang tìm tên miền…</string>
+    <string name="account_setup_mpn_domain">Tên miền thư</string>
+    <string name="account_setup_mpn_mailbox">Tên hộp thư</string>
+</resources>
