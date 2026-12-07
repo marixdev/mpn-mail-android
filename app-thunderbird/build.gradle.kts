@@ -17,8 +17,8 @@ android {
         applicationId = "biz.mpanel.mail"
         testApplicationId = "net.thunderbird.android.tests"
 
-        versionCode = 4
-        versionName = "28.0"
+        versionCode = 1
+        versionName = "1.0.0"
 
         buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Thunderbird for Android\"")
     }
