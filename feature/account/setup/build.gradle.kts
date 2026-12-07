@@ -42,6 +42,7 @@ dependencies {
     api(projects.feature.account.server.validation)
 
     implementation(projects.feature.thundermail.api)
+    implementation(libs.jetbrains.compose.material3)
     testImplementation(projects.core.ui.compose.testing)
 
     testImplementation(platform(libs.forkhandles.bom))

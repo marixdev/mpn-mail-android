@@ -2,17 +2,21 @@ package app.k9mail.feature.account.setup.ui.autodiscovery
 
 import android.content.res.Resources
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.testTag
@@ -27,6 +31,7 @@ import app.k9mail.feature.account.setup.ui.autodiscovery.AccountAutoDiscoveryCon
 import app.k9mail.feature.account.setup.ui.autodiscovery.AccountAutoDiscoveryContract.State
 import app.k9mail.feature.account.setup.ui.autodiscovery.view.AutoDiscoveryResultApprovalView
 import app.k9mail.feature.account.setup.ui.autodiscovery.view.AutoDiscoveryResultView
+import java.util.Calendar
 import net.thunderbird.components.ui.bolt.molecule.ContentLoadingErrorView
 import net.thunderbird.components.ui.bolt.molecule.ErrorView
 import net.thunderbird.components.ui.bolt.molecule.LoadingView
@@ -35,6 +40,7 @@ import net.thunderbird.components.ui.bolt.molecule.input.PasswordInput
 import net.thunderbird.components.ui.bolt.template.ResponsiveWidthContainer
 import net.thunderbird.components.ui.bolt.theme.BoltTheme
 import net.thunderbird.feature.thundermail.ui.component.ThundermailButtonPanel
+import org.koin.core.context.GlobalContext
 
 @Composable
 internal fun AccountAutoDiscoveryContent(
@@ -65,17 +71,25 @@ internal fun AccountAutoDiscoveryContent(
                     .verticalScroll(scrollState)
                     .padding(responsiveWidthPadding),
             ) {
-                AppTitleTopHeader(
-                    title = brandName,
-                )
-                Spacer(modifier = Modifier.weight(1f))
                 if (brandName == "MPN Mail") {
+                    MiniPanelHeader(brandName = brandName)
                     MiniPanelConnectForm(
                         onSignIn = { settings, password ->
                             onEvent(Event.MiniPanelSignIn(settings, password))
                         },
                     )
+                    Spacer(modifier = Modifier.weight(1f))
+                    MiniPanelFooter(
+                        year = Calendar.getInstance().get(Calendar.YEAR),
+                        modifier = Modifier
+                            .align(Alignment.CenterHorizontally)
+                            .padding(vertical = BoltTheme.spacings.double),
+                    )
                 } else {
+                    AppTitleTopHeader(
+                        title = brandName,
+                    )
+                    Spacer(modifier = Modifier.weight(1f))
                     @Suppress("ViewModelForwarding")
                     AutoDiscoveryContent(
                         state = state,
@@ -84,8 +98,8 @@ internal fun AccountAutoDiscoveryContent(
                         onScanQrCodeClick = onScanQrCodeClick,
                         oAuthViewModel = oAuthViewModel,
                     )
+                    Spacer(modifier = Modifier.weight(1f))
                 }
-                Spacer(modifier = Modifier.weight(1f))
             }
 
             WizardNavigationBar(
@@ -94,6 +108,29 @@ internal fun AccountAutoDiscoveryContent(
                 state = WizardNavigationBarState(showNext = brandName != "MPN Mail" && state.isNextButtonVisible),
             )
         }
+    }
+}
+
+@Composable
+internal fun MiniPanelHeader(
+    brandName: String,
+    modifier: Modifier = Modifier,
+    languageSwitcher: AppLanguageSwitcher? = remember {
+        GlobalContext.getOrNull()?.getOrNull<AppLanguageSwitcher>()
+    },
+    languageMenuExpanded: Boolean = false,
+) {
+    Box(modifier = modifier.fillMaxWidth()) {
+        AppTitleTopHeader(title = brandName)
+        val selected = resolveLanguageOption(languageSwitcher?.currentLanguage().orEmpty())
+        MiniPanelLanguagePicker(
+            selected = selected,
+            onSelect = { languageSwitcher?.setLanguage(it.code) },
+            initiallyExpanded = languageMenuExpanded,
+            modifier = Modifier
+                .align(Alignment.TopEnd)
+                .padding(top = BoltTheme.spacings.half, end = BoltTheme.spacings.double),
+        )
     }
 }
 

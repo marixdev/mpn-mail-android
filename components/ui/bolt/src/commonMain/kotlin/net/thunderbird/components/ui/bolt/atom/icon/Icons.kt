@@ -27,6 +27,7 @@ import androidx.compose.material.icons.outlined.Folder
 import androidx.compose.material.icons.outlined.Inbox
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.KeyboardArrowDown
+import androidx.compose.material.icons.outlined.Language
 import androidx.compose.material.icons.outlined.Menu
 import androidx.compose.material.icons.outlined.MoreVert
 import androidx.compose.material.icons.outlined.Report
@@ -156,6 +157,7 @@ object Icons {
 
         val KeyboardArrowDown: ImageVector = Icons.Outlined.KeyboardArrowDown
 
+        val Language: ImageVector = Icons.Outlined.Language
         val Lock: ImageVector = OutlinedLockIcon
 
         val MarkEmailRead: ImageVector = OutlinedMarkEmailRead

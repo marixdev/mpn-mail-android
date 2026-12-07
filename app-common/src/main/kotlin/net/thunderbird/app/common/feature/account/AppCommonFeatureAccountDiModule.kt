@@ -1,6 +1,8 @@
 package net.thunderbird.app.common.feature.account
 
 import androidx.work.WorkerParameters
+import app.k9mail.feature.account.setup.ui.autodiscovery.AppLanguageSwitcher
+import com.fsck.k9.ui.base.AppLanguageManager
 import net.thunderbird.app.common.account.data.DefaultLegacyAccountManager
 import net.thunderbird.app.common.feature.account.usecase.DefaultDeleteAccount
 import net.thunderbird.app.common.feature.account.usecase.DefaultGetDefaultAccountId
@@ -51,6 +53,13 @@ internal val appCommonFeatureAccountDiModule = module {
             context = androidContext(),
             workerParams = parameters,
         )
+    }
+    factory<AppLanguageSwitcher> {
+        val appLanguageManager = get<AppLanguageManager>()
+        object : AppLanguageSwitcher {
+            override fun currentLanguage(): String = appLanguageManager.getAppLanguage()
+            override fun setLanguage(code: String) = appLanguageManager.setAppLanguage(code)
+        }
     }
     factory<BackgroundAccountRemover> {
         DefaultBackgroundAccountRemover(

@@ -11,4 +11,15 @@
     <string name="account_setup_mpn_domain">Dominio de correo</string>
     <string name="account_setup_mpn_mailbox">Nombre del buzón</string>
     <string name="account_setup_mpn_sign_in">Iniciar sesión</string>
+    <string name="account_setup_mpn_sign_in_title">Inicia sesión en tu buzón</string>
+    <string name="account_setup_mpn_subtitle_server">Introduce la dirección del servidor Mini Panel que aloja tu correo.</string>
+    <string name="account_setup_mpn_subtitle_account">Usa el nombre del buzón y la contraseña que te dio tu administrador.</string>
+    <string name="account_setup_mpn_step">Paso %1$d de %2$d</string>
+    <string name="account_setup_mpn_server_hint">Por ejemplo: mail.example.com</string>
+    <string name="account_setup_mpn_connected_to">Servidor conectado</string>
+    <string name="account_setup_mpn_change_server">Cambiar</string>
+    <string name="account_setup_mpn_address_preview">Dirección de correo: %s</string>
+    <string name="account_setup_mpn_secure_note">Tu conexión está cifrada con HTTPS</string>
+    <string name="account_setup_mpn_language">Idioma</string>
+    <string name="account_setup_mpn_copyright">© %1$d Mini Panel. Todos los derechos reservados.</string>
 </resources>
