@@ -19,7 +19,11 @@ jobs:
       - uses: ./.github/actions/setup-gradle
       - uses: android-actions/setup-android@v3
         with:
-          packages: platform-tools platforms;android-37
+          packages: platform-tools
+      - name: Install Android compile SDK
+        run: |
+          sdkmanager --list --channel=3 | awk '$1 ~ /^platforms;android-/ { print $1 }'
+          sdkmanager --channel=3 "platforms;android-37"
       - name: Build the debug APK
         run: ./gradlew --no-daemon :app-thunderbird:assembleFossDebug -Pminify=false
       - name: Upload QA APK
